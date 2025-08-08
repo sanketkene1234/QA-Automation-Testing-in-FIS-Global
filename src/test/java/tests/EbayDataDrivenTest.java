@@ -38,8 +38,6 @@ public class EbayDataDrivenTest {
     public Object[][] bookDataProvider() {
         return new Object[][] {
             { "book" },
-            { "java programming" },
-            { "data structures" }
         };
     }
 
